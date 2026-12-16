@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-234221-4053-FiniteGroupCosetPartitionWithDistinctSizes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "0d4716bff1250eae475458f64f696aa102b44589dfb55c2f271c125ad1d383e1",
+      "source": {
+        "revision": "9cde233aadf1c2eb313e2dcfd768c572c83a3672",
+        "path": "README.md",
+        "sha256": "3a5539ea9f594f101717ff7443dfac529ec8a90d0d3d7d1c47d557fd9660ce77",
+        "authors": [
+          "Marcel Herzog",
+          "Jochanan Schönheim"
+        ],
+        "locator": "Section 2, first-edition page 49, the question attributed to Herzog and Schönheim about partitioning a finite group into cosets of different sizes.",
+        "prior_credit": "Erdős attributes the finite-group question to Herzog and Schönheim. Korec and Znám preserve the subgroup indices in a finite quotient. Margolis and Schnabel settle groups of order less than 1440."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a finite group $G$ with an exact partition into $k\\ge 2$ left cosets $a_1H_1,\\ldots,a_kH_k$ whose sizes $|a_1H_1|,\\ldots,|a_kH_k|$ are pairwise distinct?",
+          "title": "Herzog–Schönheim question on finite-group coset partitions with distinct sizes",
+          "value": "The target specifies a finite group and an exact partition into left cosets of pairwise distinct cardinalities. A proof would exhibit such a partition. A disproof would rule out all such finite-group partitions."
+        },
+        "zh": {
+          "statement": "是否存在有限群 $G$，能够精确划分为 $k\\ge 2$ 个左陪集 $a_1H_1,\\ldots,a_kH_k$，使其大小 $|a_1H_1|,\\ldots,|a_kH_k|$ 两两不同？",
+          "title": "Herzog–Schönheim 关于有限群能否划分为大小互异的陪集的问题",
+          "value": "命题指定一个有限群及其左陪集精确划分，并要求各陪集的元素个数两两不同。证明须给出这样的划分，否证须排除所有这样的有限群划分。"
+        }
+      }
+    }
+  }
 }
